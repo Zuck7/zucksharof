@@ -16,6 +16,18 @@ const ExternalIcon = ({ className }) => (
 
 const projects = [
   {
+    imagePath: null,
+    title: 'Tracer',
+    subtitle: 'AI Agent That Runs Food Product Recalls End to End · MongoDB Hackathon',
+    period: 'Nov 2026',
+    text: "When a batch of food turns out to contain undeclared allergens like peanuts, every unit has to be pulled back from warehouse shelves, open orders, trucks and customers' homes, across systems that don't talk to each other. Built in one day with a team of three at MongoDB's \"Agents in Context\" hackathon in Toronto, Tracer runs the whole recall: it puts affected units on hold, cancels open orders, intercepts shipments already on the road, and notifies each affected customer exactly once. Every action is read back and stored as proof in MongoDB Atlas, so a crashed agent, a silently dropped write or a changed carrier API can't let unsafe food ship. When an API breaks, Claude repairs the call, and the proven fix is saved to Atlas Vector Search so the next recall repairs itself with no LLM call.",
+    techStack: ['Python', 'FastAPI', 'MongoDB Atlas', 'Atlas Vector Search', 'Claude API', 'Voyage AI', 'Change Streams', 'pytest'],
+    githubUrl: 'https://github.com/Zuck7/tracer',
+    liveUrl: '',
+    featured: true,
+    impact: '61/61 recall steps verified',
+  },
+  {
     imagePath: shopdesc,
     title: 'Multi-Agent Product Copywriting',
     subtitle: 'AI-Powered Product Copywriting Platform',
