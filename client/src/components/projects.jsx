@@ -18,10 +18,14 @@ const projects = [
   {
     imagePath: null,
     title: 'Tracer',
-    subtitle: 'AI Agent That Runs Food Product Recalls End to End · MongoDB Hackathon',
+    subtitle: 'Voice-Enabled AI Agent That Runs Food Product Recalls End to End · MongoDB Hackathon',
     period: 'Nov 2026',
-    text: "When a batch of food turns out to contain undeclared allergens like peanuts, every unit has to be pulled back from warehouse shelves, open orders, trucks and customers' homes, across systems that don't talk to each other. Built in one day with a team of three at MongoDB's \"Agents in Context\" hackathon in Toronto, Tracer runs the whole recall: it puts affected units on hold, cancels open orders, intercepts shipments already on the road, and notifies each affected customer exactly once. Every action is read back and stored as proof in MongoDB Atlas, so a crashed agent, a silently dropped write or a changed carrier API can't let unsafe food ship. When an API breaks, Claude repairs the call, and the proven fix is saved to Atlas Vector Search so the next recall repairs itself with no LLM call.",
-    techStack: ['Python', 'FastAPI', 'MongoDB Atlas', 'Atlas Vector Search', 'Claude API', 'Voyage AI', 'Change Streams', 'pytest'],
+    text: [
+      "When a batch of food turns out to contain undeclared allergens like peanuts, every unit has to be pulled back from warehouse shelves, open orders, trucks and customers' homes. Built in one day with a team of three at MongoDB's \"Agents in Context\" hackathon in Toronto, Tracer runs the whole recall: it puts affected units on hold, cancels open orders, intercepts shipments already on the road, and notifies each affected customer exactly once.",
+      "Every action is read back and stored as proof in MongoDB Atlas, so a crashed agent, a silently dropped write or a changed carrier API can't let unsafe food ship. When an API breaks, Claude repairs the call, and the proven fix is saved to Atlas Vector Search so the next recall repairs itself with no LLM call.",
+      "Voice chat with ElevenLabs: suppliers can report a problem, approve the plan or ask how the recall is going out loud. Every spoken request goes through the same approval gate as typed chat, questions about a unit, order or shipment are answered with live read-only lookups, and a narrator reads each update aloud. The API key never reaches the browser; each conversation opens with a short-lived signed URL.",
+    ],
+    techStack: ['Python', 'FastAPI', 'MongoDB Atlas', 'Atlas Vector Search', 'Claude API', 'ElevenLabs Agents', 'Voyage AI', 'Change Streams', 'pytest'],
     githubUrl: 'https://github.com/Zuck7/tracer',
     liveUrl: '',
     featured: true,
@@ -188,7 +192,11 @@ function Projects() {
                     </div>
                   </div>
 
-                  <p className="text-slate-600 text-sm leading-relaxed mb-4 sm:mb-5">{project.text}</p>
+                  <div className="space-y-3 mb-4 sm:mb-5">
+                    {(Array.isArray(project.text) ? project.text : [project.text]).map((para, i) => (
+                      <p key={i} className="text-slate-600 text-sm leading-relaxed">{para}</p>
+                    ))}
+                  </div>
 
                   <div className="flex flex-wrap gap-2">
                     {project.techStack.map((tech, idx) => (
