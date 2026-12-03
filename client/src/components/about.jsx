@@ -33,9 +33,12 @@ function About() {
                 <p>
                   I'm a software engineer and machine learning engineer focused on building production-style ML systems and
                   AI-driven products, from multi-agent LLM pipelines and RAG systems to TFX/Airflow training pipelines and
-                  full-stack applications. Most recently, I evaluated and improved LLM outputs as an AI Training Contractor at{' '}
-                  <span className="text-slate-900 font-semibold">Mercor</span>, and built Python automation, Oracle SQL tooling,
-                  and Power BI reporting as a Software Consultant Intern at <span className="text-slate-900 font-semibold">KPMG</span>.
+                  full-stack applications. Right now I'm a Software Engineer Intern at{' '}
+                  <span className="text-slate-900 font-semibold">AMZ Prep</span>, where I own the invoice audit platform that
+                  checks supplier and customer billing for the Finance team, and an AI Trainer at{' '}
+                  <span className="text-slate-900 font-semibold">Mercor</span>, evaluating LLM outputs for leading AI labs.
+                  Before that, I built Python automation, Oracle SQL tooling, and Power BI reporting as a Software Consultant
+                  Intern at <span className="text-slate-900 font-semibold">KPMG</span>.
                 </p>
                 <p>
                   My technical foundation spans the full stack: <span className="text-slate-900 font-semibold">Python</span>,{' '}
@@ -61,7 +64,7 @@ function About() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-8">
           {[
             { label: 'Focus', value: 'ML Systems & Full-Stack Engineering' },
-            { label: 'Currently Building', value: 'Multi-Agent & RAG Systems' },
+            { label: 'Currently Building', value: 'Invoice Audit Platform at AMZ Prep' },
           ].map((item, i) => (
             <div key={i} className="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5">
               <p className="text-slate-400 text-xs uppercase tracking-wider font-semibold mb-1">{item.label}</p>

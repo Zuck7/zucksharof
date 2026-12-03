@@ -7,10 +7,21 @@ Centennial College                                                              
 Ontario Advanced Diploma in AI, Software Engineering Technology            Aug 2024 – Dec 2027
 
 Experience
-AI Training Contractor                                                        May 2026 – June 2026
+Software Engineer Intern                                                     Sep 2026 – Present
+AMZ Prep                                                                              Toronto, ON
+  • Own the design and delivery of AMZ Prep's invoice audit platform, which the Finance team uses to check supplier and customer billing across ~10 warehouse partners, with the goal of cutting month-end invoicing from 10 working days to 5
+  • Replaced line-by-line manual invoice review with a Python/FastAPI audit engine that checks every charge against contract rates and warehouse activity, using Gemini (Vertex AI) to flag anomalies the rules miss; built to automate ~100–120 hours/month of audit work
+  • Built React/TypeScript review screens with AWS Cognito sign-in, so Finance can review flagged charges before AMZ Prep pays a supplier or bills a customer
+  • Built the system to production standards: PDF/Excel ingestion into S3, PostgreSQL 16 on RDS with Flyway migrations, Docker deploys to EC2 with health checks and automatic rollback, and GitHub Actions CI running ~100 pytest tests
+
+AI Trainer                                                                   May 2026 – Present
 Mercor                                                              Remote (San Francisco, CA)
-  • Evaluated and ranked LLM outputs across coding and consulting tasks using structured rubrics, comparing model responses side by side and providing written rationale for each ranking to improve model alignment
-  • Identified hallucinations, factual inaccuracies, and safety issues in model-generated responses, documenting failure patterns and providing detailed feedback to support model improvement for leading AI labs
+  • Evaluate and rank LLM outputs across reasoning, coding and instruction-following tasks using structured rubrics and written rationale, improving model alignment for leading AI labs
+  • Design and record narrated expert workflows in software engineering, ML and data science (e.g., debugging, regression testing) used to train AI models; recognized by my manager as the project's top writer
+
+Software Engineer (AI Training)                                          Aug 2026 – Sep 2026
+Alignerr                                                                                   Remote
+  • Wrote and reviewed software engineering tasks and reference solutions used to train and evaluate AI coding models
 
 Software Consultant Intern                                                     Jan 2026 – Apr 2026
 KPMG                                                                                  Toronto, ON

@@ -63,10 +63,12 @@ function Home() {
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto mb-6 sm:mb-8">
               Building intelligent systems at the intersection of AI and software engineering.
-              Most recently evaluated and improved LLM outputs as an AI Training Contractor at{' '}
-              <span className="text-slate-900 font-semibold">Mercor</span>, and built automation, SQL, and
+              Currently a Software Engineer Intern at{' '}
+              <span className="text-slate-900 font-semibold">AMZ Prep</span>, where I own the invoice audit
+              platform for the Finance team, and an AI Trainer at{' '}
+              <span className="text-slate-900 font-semibold">Mercor</span>. Previously built automation, SQL, and
               reporting tooling as a Software Consultant Intern at{' '}
-              <span className="text-slate-900 font-semibold">KPMG</span>, while completing my Advanced Diploma
+              <span className="text-slate-900 font-semibold">KPMG</span>, all while completing my Advanced Diploma
               in AI &amp; Software Engineering Technology at{' '}
               <span className="text-slate-900 font-semibold">Centennial College</span>.
             </p>
@@ -212,19 +214,19 @@ function Home() {
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-6">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium mb-4">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                  Most Recent
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  Current Role
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-1">AI Training Contractor</h3>
-                <p className="text-slate-600 font-medium">Mercor · Remote (San Francisco, CA)</p>
+                <h3 className="text-xl font-bold text-slate-900 mb-1">Software Engineer Intern</h3>
+                <p className="text-slate-600 font-medium">AMZ Prep · Toronto, ON</p>
               </div>
-              <p className="text-slate-500 text-sm font-medium flex-shrink-0">May 2026 – June 2026</p>
+              <p className="text-slate-500 text-sm font-medium flex-shrink-0">September 2026 – Present</p>
             </div>
 
             <ul className="space-y-3">
               {[
-                'Evaluated and ranked LLM outputs across coding and consulting tasks using structured rubrics, comparing model responses side by side and writing rationale for each ranking to improve model alignment',
-                'Identified hallucinations, factual inaccuracies, and safety issues in model-generated responses, documenting failure patterns and providing detailed feedback for leading AI labs',
+                "Own the design and delivery of AMZ Prep's invoice audit platform, which the Finance team uses to check supplier and customer billing across ~10 warehouse partners, with the goal of cutting month-end invoicing from 10 working days to 5",
+                'Replaced manual invoice review with a Python/FastAPI audit engine that checks every charge against contract rates, using Gemini (Vertex AI) to flag anomalies the rules miss',
               ].map((point, i) => (
                 <li key={i} className="flex items-start gap-3 text-slate-600 text-sm leading-relaxed">
                   <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-violet-400 flex-shrink-0" />

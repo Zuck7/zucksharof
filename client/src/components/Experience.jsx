@@ -2,17 +2,46 @@ import { Link } from 'react-router-dom';
 
 const experiences = [
   {
-    title: 'AI Training Contractor',
+    title: 'Software Engineer Intern',
+    company: 'AMZ Prep',
+    location: 'Toronto, ON',
+    duration: 'September 2026 – Present',
+    current: true,
+    highlights: [
+      { label: 'Month-end invoicing target (working days)', value: '10 → 5' },
+      { label: 'Warehouse partners whose billing is audited', value: '~10' },
+    ],
+    points: [
+      "Own the design and delivery of AMZ Prep's invoice audit platform, which the Finance team uses to check supplier and customer billing across ~10 warehouse partners, with the goal of cutting month-end invoicing from 10 working days to 5",
+      'Replaced line-by-line manual invoice review with a Python/FastAPI audit engine that checks every charge against contract rates and warehouse activity, using Gemini (Vertex AI) to flag anomalies the rules miss; built to automate ~100–120 hours/month of audit work',
+      'Built React/TypeScript review screens with AWS Cognito sign-in, so Finance can review flagged charges before AMZ Prep pays a supplier or bills a customer',
+      'Built the system to production standards: PDF/Excel ingestion into S3, PostgreSQL 16 on RDS with versioned Flyway migrations, Docker deploys to EC2 with health checks and automatic rollback, and GitHub Actions CI running ~100 pytest tests',
+    ],
+    tags: ['Python', 'FastAPI', 'Gemini (Vertex AI)', 'React', 'TypeScript', 'PostgreSQL', 'AWS', 'Docker', 'GitHub Actions'],
+  },
+  {
+    title: 'AI Trainer',
     company: 'Mercor',
     location: 'Remote (San Francisco, CA)',
-    duration: 'May 2026 – June 2026',
-    current: false,
-    recent: true,
+    duration: 'May 2026 – Present',
+    current: true,
     points: [
-      'Evaluated and ranked LLM outputs across coding and consulting tasks using structured rubrics, comparing model responses side by side and providing written rationale for each ranking to improve model alignment',
-      'Identified hallucinations, factual inaccuracies, and safety issues in model-generated responses, documenting failure patterns and providing detailed feedback to support model improvement for leading AI labs',
+      'Evaluate and rank LLM outputs across reasoning, coding and instruction-following tasks using structured rubrics and written rationale, improving model alignment for leading AI labs',
+      'Identify hallucinations, factual inaccuracies, and safety issues in model-generated responses, documenting failure patterns and giving detailed feedback to support model improvement',
+      "Design and record narrated expert workflows in software engineering, ML and data science (e.g., debugging, regression testing) used to train AI models; recognized by my manager as the project's top writer",
     ],
     tags: ['LLM Evaluation', 'Model Alignment', 'Rubrics', 'AI Safety', 'Coding'],
+  },
+  {
+    title: 'Software Engineer (AI Training)',
+    company: 'Alignerr',
+    location: 'Remote',
+    duration: 'August 2026 – September 2026',
+    current: false,
+    points: [
+      'Wrote and reviewed software engineering tasks and reference solutions used to train and evaluate AI coding models',
+    ],
+    tags: ['AI Training', 'Code Review', 'Software Engineering'],
   },
   {
     title: 'Software Consultant Intern',
